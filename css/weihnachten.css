@@ -677,3 +677,38 @@
 @media (prefers-reduced-motion: reduce) {
   .xmas-logo-star, .xmas-hero-pill-star { animation: none !important; }
 }
+
+/* ---------- Feiertags-Öffnungszeiten ---------- */
+.xmas-hero-pill-holiday { margin-left: 10px; background: rgba(200, 66, 59, .7); }
+.xmas-holiday {
+  margin: 50px auto 0;
+  max-width: 900px;
+  padding: 30px 28px;
+  border: 1px solid rgba(199, 163, 108, .45);
+  border-radius: 20px;
+  background: rgba(12, 28, 26, .55);
+  text-align: center;
+}
+.xmas-holiday-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 18px;
+}
+.xmas-holiday-item {
+  padding: 18px 14px;
+  border-radius: 14px;
+  background: rgba(245, 239, 228, .06);
+}
+.xmas-holiday-item strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--x-gold-light);
+  font-size: 19px;
+}
+.xmas-holiday-item span { color: rgba(245, 239, 228, .85); font-size: 15px; line-height: 1.5; }
+.xmas-holiday-item.closed { background: rgba(200, 66, 59, .22); }
+@media (max-width: 767px) {
+  .xmas-holiday-grid { grid-template-columns: 1fr; }
+  .xmas-hero-pill-holiday { margin-left: 0; }
+}
